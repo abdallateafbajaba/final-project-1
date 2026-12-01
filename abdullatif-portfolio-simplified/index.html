@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fc">
+  <meta name="description"
+    content="الموقع الشخصي لعبداللطيف باجبع، طالب ذكاء اصطناعي ومهتم بالتعلم الآلي والتعلم العميق وتطوير الويب.">
+  <title>عبداللطيف باجبع | طالب ذكاء اصطناعي</title>
+
+  <!-- Bootstrap مسؤول عن الشبكة وتنسيق العناصر الجاهز -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- الخلفية المتحركة -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- شريط التنقل -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg container py-3">
+      <a class="navbar-brand fw-bold" href="#home">عبداللطيف<span class="text-primary">.</span></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-label="فتح القائمة">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto my-3 my-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">نبذة عني</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">المهارات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">المشاريع</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">التعليم</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">التواصل</a></li>
+        </ul>
+
+        <button class="btn btn-outline-primary rounded-circle" id="themeToggle" type="button" aria-label="تغيير المظهر"
+          title="تغيير المظهر">
+          <i class="bi bi-moon-stars" id="themeIcon"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- الواجهة الرئيسية -->
+    <section class="container py-5" id="home">
+      <div class="row align-items-center gy-5 py-lg-5">
+        <div class="col-lg-7" data-reveal>
+          <p class="text-primary fw-bold mb-3">مرحبًا، أنا عبداللطيف باجبع</p>
+          <h1 class="display-4 fw-bold mb-3">أتعلم اليوم،<br><span class="text-primary">لأبني حلول الغد.</span></h1>
+          <h2 class="h5 mb-3">طالب ذكاء اصطناعي <span class="text-secondary">/</span> <span dir="ltr">Artificial
+              Intelligence Student</span></h2>
+          <p class="lead text-secondary">مهتم بالتعلم الآلي والتعلم العميق، وأستمتع بتحويل الأفكار إلى مشاريع عملية، مع
+            اهتمام بتطوير الويب وتصميم الواجهات.</p>
+          <div class="d-flex flex-wrap gap-2 my-4">
+            <a class="btn btn-primary px-4" href="#projects">استكشف مشاريعي</a>
+            <a class="btn btn-outline-primary px-4" href="#contact">تواصل معي</a>
+          </div>
+          <div class="d-flex flex-wrap gap-4">
+            <a href="https://github.com/abdallateafbajaba" target="_blank" rel="noopener noreferrer"><i
+                class="bi bi-github"></i> GitHub</a>
+            <a href="mailto:lyh215414@gmail.com"><i class="bi bi-envelope"></i> البريد الإلكتروني</a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 text-center" data-reveal>
+          <img class="profile-photo" src="assets/image_converted.jpg" alt="الصورة الشخصية لعبداللطيف باجبع" fetchpriority="high">
+
+          <p class="text-secondary mt-3 mb-0">فضول مستمر، وتعلّم بالتجربة</p>
+        </div>
+      </div>
+
+      <!-- الأرقام المذكورة في معلوماتي -->
+      <div class="row g-3 text-center mt-4" data-reveal>
+        <div class="col-4">
+          <div class="number-card p-3 rounded-3"><strong>4</strong><span>مشاريع</span></div>
+        </div>
+        <div class="col-4">
+          <div class="number-card p-3 rounded-3"><strong>6</strong><span>لغات وتقنيات</span></div>
+        </div>
+        <div class="col-4">
+          <div class="number-card p-3 rounded-3"><strong>8</strong><span>أدوات عمل</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- نبذة عني -->
+    <section class="section-bg py-5" id="about">
+      <div class="container py-4">
+        <div class="section-title text-center mb-4" data-reveal>
+          <p class="text-primary fw-bold mb-2">من أنا؟</p>
+          <h2 class="fw-bold">نبذة عني</h2>
+          <p class="text-secondary">أؤمن أن أفضل طريقة للتعلم هي بناء شيء حقيقي.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7" data-reveal>
+            <div class="content-card h-100 p-4 rounded-4">
+              <p>أنا <strong>عبداللطيف باجبع</strong>، طالب ذكاء اصطناعي في المستوى الثالث بجامعة العرب، من مديرية دوعن
+                في حضرموت.</p>
+              <p>أستمتع باستكشاف مجال الذكاء الاصطناعي وتطبيقاته، وأعمل على مشاريع في التعلم الآلي <span
+                  dir="ltr">(Machine Learning)</span> والتعلم العميق <span dir="ltr">(Deep Learning)</span>. كما أهتم
+                بتطوير الويب وتصميم واجهات المستخدم.</p>
+              <p class="mb-0">ما يحفزني هو الجمع بين المعرفة النظرية والتطبيق العملي، وبناء حلول تقنية يمكن أن تقدم
+                فائدة حقيقية للمجتمع.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-5" data-reveal>
+            <div class="content-card h-100 p-4 rounded-4">
+              <p><i class="bi bi-mortarboard text-primary"></i> <strong>الدراسة:</strong> جامعة العرب – المستوى الثالث
+              </p>
+              <p><i class="bi bi-geo-alt text-primary"></i> <strong>المنشأ:</strong> مديرية دوعن، حضرموت</p>
+              <p class="mb-0"><i class="bi bi-lightbulb text-primary"></i> <strong>الاهتمامات:</strong> الذكاء الاصطناعي
+                وتطوير الويب</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- المهارات -->
+    <section class="container py-5" id="skills">
+      <div class="section-title text-center mb-4" data-reveal>
+        <p class="text-primary fw-bold mb-2">ما الذي أستخدمه؟</p>
+        <h2 class="fw-bold">المهارات التقنية</h2>
+        <p class="text-secondary">لغات وأدوات أستخدمها في الدراسة وتنفيذ المشاريع.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6" data-reveal>
+          <div class="content-card p-4 rounded-4 h-100">
+            <h3 class="h5 fw-bold mb-3"><i class="bi bi-code-slash text-primary"></i> لغات وتقنيات</h3>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge text-bg-primary">Python</span>
+              <span class="badge text-bg-primary">MATLAB</span>
+              <span class="badge text-bg-primary">SQL</span>
+              <span class="badge text-bg-primary">JavaScript</span>
+              <span class="badge text-bg-primary">HTML5</span>
+              <span class="badge text-bg-primary">CSS3</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-reveal>
+          <div class="content-card p-4 rounded-4 h-100">
+            <h3 class="h5 fw-bold mb-3"><i class="bi bi-tools text-primary"></i> البرامج والأدوات</h3>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge text-bg-light">SQL Server</span>
+              <span class="badge text-bg-light">MATLAB</span>
+              <span class="badge text-bg-light">Anaconda</span>
+              <span class="badge text-bg-light">Jupyter</span>
+              <span class="badge text-bg-light">Visual Studio</span>
+              <span class="badge text-bg-light">PyCharm</span>
+              <span class="badge text-bg-light">Claude Code</span>
+              <span class="badge text-bg-light">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-center text-secondary mt-4 mb-0" data-reveal>مجالات أهتم بتطوير نفسي فيها: <span dir="ltr">Machine
+          Learning · Deep Learning · Web Development · UI Development</span></p>
+    </section>
+
+    <!-- المشاريع -->
+    <section class="section-bg py-5" id="projects">
+      <div class="container py-4">
+        <div class="section-title text-center mb-4" data-reveal>
+          <p class="text-primary fw-bold mb-2">من الفكرة إلى التطبيق</p>
+          <h2 class="fw-bold">مشاريعي العملية</h2>
+          <p class="text-secondary">اختر تخصصًا لعرض المشاريع المرتبطة به.</p>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" id="projectFilters" data-reveal>
+          <button class="btn btn-primary filter-btn" data-filter="all" type="button">الكل</button>
+          <button class="btn btn-outline-primary filter-btn" data-filter="ml" type="button">Machine Learning</button>
+          <button class="btn btn-outline-primary filter-btn" data-filter="dl" type="button">Deep Learning</button>
+          <button class="btn btn-outline-primary filter-btn" data-filter="networks" type="button">Networks</button>
+          <button class="btn btn-outline-primary filter-btn" data-filter="systems" type="button">Software
+            Systems</button>
+        </div>
+
+        <div class="row g-4" id="projectList">
+          <div class="col-md-6 project-item" data-category="ml" data-reveal>
+            <article class="content-card h-100 rounded-4 overflow-hidden">
+              <button class="project-image" data-project="diabetes" type="button" aria-label="عرض مشروع التنبؤ بالسكري">
+                <img src="assets/project-diabetes.webp" alt="صورة مشروع التنبؤ باحتمالية الإصابة بالسكري"
+                  loading="lazy">
+              </button>
+              <div class="p-4">
+                <p class="text-primary small fw-bold mb-2">Machine Learning</p>
+                <h3 class="h5 fw-bold">نموذج التنبؤ باحتمالية الإصابة بالسكري</h3>
+                <p class="text-secondary">نموذج Decision Tree يتوقع احتمالية الإصابة بالسكري اعتمادًا على نتائج
+                  الفحوصات.</p>
+                <button class="btn btn-link p-0 text-primary project-open" data-project="diabetes" type="button">تفاصيل
+                  المشروع <i class="bi bi-arrow-left"></i></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 project-item" data-category="dl" data-reveal>
+            <article class="content-card h-100 rounded-4 overflow-hidden">
+              <button class="project-image" data-project="gru" type="button" aria-label="عرض مشروع التنبؤ بالطاقة">
+                <img src="assets/project-gru.webp" alt="صورة مشروع التنبؤ باستهلاك الطاقة باستخدام GRU" loading="lazy">
+              </button>
+              <div class="p-4">
+                <p class="text-primary small fw-bold mb-2">Deep Learning</p>
+                <h3 class="h5 fw-bold">التنبؤ باستهلاك الطاقة في منزل ذكي</h3>
+                <p class="text-secondary">نموذج GRU يتنبأ باستهلاك الكهرباء في الساعة التالية بالاعتماد على الساعات
+                  الأربع السابقة.</p>
+                <button class="btn btn-link p-0 text-primary project-open" data-project="gru" type="button">تفاصيل
+                  المشروع <i class="bi bi-arrow-left"></i></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 project-item" data-category="networks" data-reveal>
+            <article class="content-card h-100 rounded-4 overflow-hidden">
+              <button class="project-image" data-project="hotel" type="button" aria-label="عرض مشروع شبكة فندق الأوس">
+                <img src="assets/project-network.webp" alt="صورة تصميم شبكة فندق الأوس" loading="lazy">
+              </button>
+              <div class="p-4">
+                <p class="text-primary small fw-bold mb-2">Computer Networks</p>
+                <h3 class="h5 fw-bold">تصميم شبكة فندق الأوس</h3>
+                <p class="text-secondary">شبكة لفندق يتكون من فرعين مع غرفة تحكم مشتركة لإدارة الأجهزة ومتابعة البيانات.
+                </p>
+                <button class="btn btn-link p-0 text-primary project-open" data-project="hotel" type="button">تفاصيل
+                  المشروع <i class="bi bi-arrow-left"></i></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 project-item" data-category="systems" data-reveal>
+            <article class="content-card h-100 rounded-4 overflow-hidden">
+              <button class="project-image" data-project="contracting" type="button"
+                aria-label="عرض مشروع نظام المقاولات">
+                <img src="assets/project-contracting.webp" alt="صورة نظام إدارة شركات المقاولات" loading="lazy">
+              </button>
+              <div class="p-4">
+                <p class="text-primary small fw-bold mb-2">Software Systems</p>
+                <h3 class="h5 fw-bold">نظام إدارة شركات المقاولات</h3>
+                <p class="text-secondary">نظام لمعالجة غياب التنظيم التقني والهيكلي في إدارة أعمال البناء والمقاولات في
+                  المجتمع الحضرمي.</p>
+                <button class="btn btn-link p-0 text-primary project-open" data-project="contracting"
+                  type="button">تفاصيل المشروع <i class="bi bi-arrow-left"></i></button>
+              </div>
+            </article>
+          </div>
+        </div>
+        <p class="text-center text-secondary mt-4" id="noProjects" hidden>لا توجد مشاريع في هذا التصنيف.</p>
+      </div>
+    </section>
+
+    <!-- التعليم -->
+    <section class="container py-5" id="education">
+      <div class="section-title text-center mb-4" data-reveal>
+        <p class="text-primary fw-bold mb-2">رحلتي الأكاديمية</p>
+        <h2 class="fw-bold">التعليم والاهتمامات</h2>
+      </div>
+      <div class="content-card rounded-4 p-4 mx-auto education-card" data-reveal>
+        <p class="text-primary fw-bold mb-2"><i class="bi bi-mortarboard"></i> الدراسة الحالية</p>
+        <h3 class="h4 fw-bold">جامعة العرب</h3>
+        <p class="text-secondary mb-3">طالب ذكاء اصطناعي – المستوى الثالث</p>
+        <div class="d-flex flex-wrap gap-2">
+          <span class="badge text-bg-light">Artificial Intelligence</span>
+          <span class="badge text-bg-light">Machine Learning</span>
+          <span class="badge text-bg-light">Deep Learning</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- التواصل -->
+    <section class="section-bg py-5" id="contact">
+      <div class="container py-4">
+        <div class="section-title text-center mb-4" data-reveal>
+          <p class="text-primary fw-bold mb-2">لنبدأ محادثة</p>
+          <h2 class="fw-bold">يسعدني تواصلك</h2>
+          <p class="text-secondary">لديك فكرة أو فرصة أو ملاحظة حول أحد المشاريع؟ أرسل لي رسالة.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-5" data-reveal>
+            <div class="content-card rounded-4 p-4 h-100">
+              <h3 class="h5 fw-bold mb-3">دعنا نتواصل</h3>
+              <p class="text-secondary">يسعدني الاطلاع على رسائلك ومناقشة الأفكار والمشاريع التقنية.</p>
+              <p class="mb-3"><i class="bi bi-envelope text-primary"></i> <a href="mailto:lyh215414@gmail.com"
+                  dir="ltr">lyh215414@gmail.com</a></p>
+              <p class="mb-0"><i class="bi bi-github text-primary"></i> <a href="https://github.com/abdallateafbajaba"
+                  target="_blank" rel="noopener noreferrer">حساب GitHub</a></p>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-reveal>
+            <form class="content-card rounded-4 p-4" id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="contactName">الاسم</label>
+                  <input class="form-control" id="contactName" type="text" placeholder="اكتب اسمك" required>
+                  <div class="invalid-feedback">اكتب اسمًا صحيحًا من حرفين على الأقل.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="contactEmail">البريد الإلكتروني</label>
+                  <input class="form-control" id="contactEmail" type="email" placeholder="name@example.com" dir="ltr"
+                    required>
+                  <div class="invalid-feedback">أدخل بريدًا إلكترونيًا صحيحًا.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="contactSubject">موضوع الرسالة</label>
+                  <input class="form-control" id="contactSubject" type="text" placeholder="موضوع الرسالة" required>
+                  <div class="invalid-feedback">اكتب موضوعًا من 3 أحرف على الأقل.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="contactMessage">الرسالة</label>
+                  <textarea class="form-control" id="contactMessage" rows="5" placeholder="اكتب رسالتك هنا"
+                    required></textarea>
+                  <div class="invalid-feedback">اكتب رسالة من 10 أحرف على الأقل.</div>
+                </div>
+                <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                  <button class="btn btn-primary px-4" type="submit">تحقق وافتح البريد</button>
+                  <span class="text-secondary small">سيتم فتح تطبيق البريد بعد التحقق.</span>
+                </div>
+              </div>
+              <p class="mt-3 mb-0 small" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- تذييل الموقع -->
+  <footer class="container py-4 text-center">
+    <p class="mb-1 fw-bold">عبداللطيف باجبع</p>
+    <p class="text-secondary small mb-0">صُنع بشغف للتعلم والبناء · © <span id="currentYear"></span></p>
+  </footer>
+
+  <!-- زر الرجوع للأعلى -->
+  <button class="btn btn-primary rounded-circle" id="backToTop" type="button" aria-label="العودة إلى أعلى الصفحة">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- نافذة تفاصيل المشروع -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="modalTitle">تفاصيل المشروع</h2>
+          <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body">
+          <img class="img-fluid rounded-3 mb-3" id="modalImage" src="" alt="">
+          <p id="modalDescription"></p>
+          <h3 class="h6 fw-bold">فكرة المشروع</h3>
+          <p id="modalIdea"></p>
+          <h3 class="h6 fw-bold">التقنيات المستخدمة</h3>
+          <div class="d-flex flex-wrap gap-2" id="modalTech"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
